@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nikhil Das, video editor (sample site)</title>
+<meta name="description" content="Sample portfolio website for a video editor: reels, promo videos, prices and WhatsApp enquiries.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2314181f'/%3E%3Cpath d='M12 9l11 7-11 7z' fill='%23f6b73c'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<p class="sample">Sample site by Ghanasyam Sarma. The editor, businesses, videos and prices are made up.</p>
+
+<!-- The menu is drawn like an editing timeline: each section is a clip, and the playhead follows the scroll. -->
+<nav class="timeline" aria-label="Sections">
+  <div class="track">
+    <a href="#home" style="--c:#c9d4dc">Home</a>
+    <a href="#reels" style="--c:#f6b73c">Reels</a>
+    <a href="#promos" style="--c:#7cc7ba">Promos</a>
+    <a href="#prices" style="--c:#f0a08f">Prices</a>
+    <a href="#about" style="--c:#c5b6e8">About</a>
+    <a href="#contact" style="--c:#8fd3a6">Contact</a>
+    <span class="playhead" aria-hidden="true"></span>
+  </div>
+</nav>
+
+<main id="main">
+  <section id="home" class="hero wrap">
+    <div class="hero-text">
+      <h1>Nikhil Das</h1>
+      <p class="lead">I edit reels and promo videos for cafés, gyms, shops and homestays.</p>
+      <div class="actions">
+        <a class="btn wa" data-wa="Hi Nikhil, I'd like to talk about a video.">Message on WhatsApp</a>
+        <a class="btn plain" href="#reels">Watch the work</a>
+      </div>
+    </div>
+    <!-- Swap this drawing for the client's photo: <img src="photo.jpg" alt="..."> -->
+    <svg class="portrait" viewBox="0 0 440 500" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Illustration of an editor wearing headphones">
+      <rect width="440" height="500" fill="#f6b73c"/>
+      <circle cx="220" cy="238" r="178" fill="#f9d27e"/>
+      <path d="M52 500c6-104 66-146 168-146s162 42 168 146z" fill="#14181f"/>
+      <path d="M176 300h88v62c0 26-88 26-88 0z" fill="#a5643f"/>
+      <path d="M142 196c0-62 34-94 78-94s78 32 78 94c0 74-34 122-78 122s-78-48-78-122z" fill="#c07f55"/>
+      <path d="M136 208c-10-84 34-128 92-128 50 0 86 40 76 126-10-34-26-52-46-58-34 14-80 10-100 2-12 12-18 32-22 58z" fill="#2a1c1a"/>
+      <path d="M130 214c-6-104 40-150 90-150s96 46 90 150" fill="none" stroke="#e5432d" stroke-width="16" stroke-linecap="round"/>
+      <rect x="110" y="196" width="36" height="72" rx="16" fill="#e5432d"/><rect x="294" y="196" width="36" height="72" rx="16" fill="#e5432d"/>
+      <g fill="none" stroke="#14181f" stroke-width="6"><circle cx="186" cy="222" r="25"/><circle cx="254" cy="222" r="25"/><path d="M211 220q9-6 18 0"/></g>
+      <path d="M194 278q26 20 52 0" fill="none" stroke="#5a2f1d" stroke-width="6" stroke-linecap="round"/>
+    </svg>
+    <ul class="does">
+      <li>Instagram Reels</li><li>Business promos</li><li>Captions and titles</li><li>Colour and sound clean-up</li>
+    </ul>
+  </section>
+
+  <section id="reels" class="band dark">
+    <div class="wrap">
+      <h2>Reels</h2>
+      <p class="intro">Vertical, captioned, and cut to make sense with the sound off.</p>
+      <div class="reels">
+        <figure><div class="player tall" data-video="chai" data-title="Corner Chai reel"></div><figcaption><b>Corner Chai</b> One day at a tea stall, told in three pours.</figcaption></figure>
+        <figure><div class="player tall" data-video="gym" data-title="Ironyard Gym reel"></div><figcaption><b>Ironyard Gym</b> Hard cuts, one word per beat.</figcaption></figure>
+        <figure><div class="player tall" data-video="weave" data-title="Tant and Thread reel"></div><figcaption><b>Tant &amp; Thread</b> New stock, shown through its patterns.</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="promos" class="band">
+    <div class="wrap">
+      <h2>Business promos</h2>
+      <p class="intro">Wide videos for websites, YouTube and shop screens.</p>
+      <div class="promos">
+        <figure class="big"><div class="player" data-video="hills" data-title="Pine Row Homestay promo"></div><figcaption><b>Pine Row Homestay</b> A slow sunrise for a booking page.</figcaption></figure>
+        <figure><div class="player" data-video="bakery" data-title="Butterlane Bakery promo"></div><figcaption><b>Butterlane Bakery</b> The tray empties as you watch.</figcaption></figure>
+        <figure><div class="player" data-video="cycle" data-title="Spoke Street Repairs promo"></div><figcaption><b>Spoke Street Repairs</b> A next-day promise in six seconds.</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="prices" class="band tint">
+    <div class="wrap">
+      <h2>Services and prices</h2>
+      <p class="intro">You send the footage. Every price includes two rounds of changes.</p>
+      <ul class="prices">
+        <li><div><h3>Single reel</h3><p>Up to 60 seconds, with captions, music and a cover image. Ready in 3 days.</p></div><strong>₹1,500</strong><a class="pick" href="#contact" data-pick="Single reel">Ask about a reel</a></li>
+        <li><div><h3>Eight reels a month</h3><p>Two a week in one consistent style, planned with you at the start of the month.</p></div><strong>₹10,000</strong><a class="pick" href="#contact" data-pick="Eight reels a month">Ask about monthly reels</a></li>
+        <li><div><h3>Business promo</h3><p>Up to 2 minutes, with titles, colour and sound, plus a vertical cut for Instagram.</p></div><strong>₹6,000</strong><a class="pick" href="#contact" data-pick="Business promo">Ask about a promo</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="about" class="band">
+    <div class="wrap about">
+      <h2>About me</h2>
+      <div>
+        <p>I started out cutting college fest videos on a borrowed laptop. Now I edit for small businesses that want to look good online without hiring a full crew.</p>
+        <p>Phone footage is fine. Send me what you have and I'll tell you honestly what can be made from it, and what's worth filming again.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="band dark">
+    <div class="wrap contact">
+      <div>
+        <h2>Tell me about your video</h2>
+        <p class="intro">Fill this in and WhatsApp opens with your message already written. You can edit it before you send.</p>
+      </div>
+      <form id="form" novalidate>
+        <label for="name">Your name</label>
+        <input id="name" name="name" autocomplete="name" required aria-describedby="name-err">
+        <p class="err" id="name-err" hidden>Add your name so I know who's writing.</p>
+        <label for="service">What do you need?</label>
+        <select id="service" name="service"><option>Single reel</option><option>Eight reels a month</option><option>Business promo</option><option>Something else</option></select>
+        <label for="msg">About the video</label>
+        <textarea id="msg" name="msg" rows="4" required aria-describedby="msg-err"></textarea>
+        <p class="err" id="msg-err" hidden>Add a line about the video you want.</p>
+        <button class="btn wa" type="submit">Open in WhatsApp</button>
+        <p class="fallback" id="fallback" role="status" hidden>WhatsApp didn't open? <a id="fallback-link" target="_blank" rel="noopener">Open it here</a>.</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap"><p>Nikhil Das is a fictional editor. Site designed and built by Ghanasyam Sarma as a sample.</p></footer>
+
+<a class="float btn wa" data-wa="Hi Nikhil, I'd like to talk about a video.">WhatsApp</a>
+<noscript><p class="wrap">Turn on JavaScript to play the videos and use the contact form.</p></noscript>
+<script src="script.js"></script>
+</body>
+</html>
